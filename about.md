@@ -7,7 +7,7 @@ title: About this project
 
 ## Research question
 
-_What questions does your project seek to answer, why, and how?_ 
+Esaminare dove sono conservati alcuni dei dipinti di Thomas Cole analizzandoli mano a mano 
 
 ## Data and sources
 
