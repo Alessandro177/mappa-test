@@ -1,3 +1,20 @@
+# Thomas Cole
+## Questo repository è una mappa sulla collocazione delle opere dell'artista 
+La scelta di organizzare questo progetto con una mappa interattiva è nata dall'idea di voler creare un percorso che permettesse di "scorrere" alcune delle opere dell'artista. 
+## Fonti
+- National Gallery of Canada, *Thomas Cole: a Fresh Look at the Father of American Landscape*, di Ian Ferguson, published in *Magazine*  
+on September 19, 2018, [link](https://www.gallery.ca/magazine/your-collection/around-the-world/thomas-cole-a-fresh-look-at-the-father-of-american). 
+- Amon Carter Museum of american Art, *The Garden of Eden*, [link](https://www.cartermuseum.org/collection/garden-eden-199010). Description: Andrew Hui, *America the Beginning*, [link](https://thevcs.org/garden-eden). Image: MrChrisWin / Wikimedia Commons, [link](https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_The_Garden_of_Eden_-_1828.jpg?uselang=it).
+- Museum of Fine Arts di Boston, *Expulsion from the Garden of Eden*, [link](https://collections.mfa.org/objects/33060/expulsion-from-the-garden-of-eden?ctx=250838d3-1e3c-4bc6-bc75-6737b1f78f38&idx=0). Image: MrChrisWin / Wikimedia Commons, [link](https://commons.wikimedia.org/wiki/File:Cole_Thomas_Expulsion_from_the_Garden_of_Eden_1828.jpg).
+- Smithsonian American Art Museum di Washington, Washington D.C., *The Subsiding of the Waters of the Deluge*, [link](https://americanart.si.edu/artwork/subsiding-waters-deluge-5080). Image: Smithsonian American Art Museum, [link](https://americanart.si.edu/artwork/subsiding-waters-deluge-5080).
+- 
+## Metodi e strumenti
+Metodologie e/o strumenti utilizzati. Cosa abbiamo imparato?
+## Credits
+Contatti di tutte le persone coinvolte con relativi ruoli.
+## Licenza e Diritti
+Riepilogo delle licenze e diritti per dati, metadati, 
+software, e fonti.
 # Storymap template (mapping track) for Digital Humanities & Data Management per i Beni Culturali (86145, B5079, 48693) 
 
 This repo is the template for the mapping track for the Digital Humanities & Data Management per i Beni Culturali (86145, B5079, 48693) class, and one of three possible tracks students can choose for the 2026/27 final exam. 
